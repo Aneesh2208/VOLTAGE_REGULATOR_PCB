@@ -1,0 +1,10 @@
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-F_Cu.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-B_Cu.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-F_Mask.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-B_Mask.gbr'.
+Plotted to 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\anees\OneDrive\Desktop\KICAD PROJECTS\12V_to_5V_USB_Regulator\12V_to_5V_USB_Regulator-job.gbrjob'.
+Info: Done.
+Info: Done.
