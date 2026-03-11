@@ -918,6 +918,12 @@
 		(color 0 0 0 0)
 		(uuid "b18fa85b-12d1-4111-8739-8c99ff880b49")
 	)
+	(junction
+		(at 109.22 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c476bd5c-4e64-49c4-ad05-287bc009058b")
+	)
 	(wire
 		(pts
 			(xy 72.39 55.88) (xy 77.47 55.88)
@@ -940,13 +946,23 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 55.88) (xy 121.92 55.88)
+			(xy 93.98 55.88) (xy 109.22 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "19e05d40-a654-4f29-b22c-5f27def29456")
+	)
+	(wire
+		(pts
+			(xy 109.22 55.88) (xy 121.92 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a1d3cd-f024-4f2a-9c77-94c2459c1da3")
 	)
 	(wire
 		(pts
@@ -1200,7 +1216,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 109.22 59.69 270)
+		(at 109.22 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1209,23 +1225,25 @@
 		(fields_autoplaced yes)
 		(uuid "3f3d9dac-7bb6-43c1-9197-9c9d92ad145f")
 		(property "Reference" "C1"
-			(at 109.22 52.07 90)
+			(at 113.03 58.4199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "0.33uF"
-			(at 109.22 54.61 90)
+			(at 113.03 60.9599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
-			(at 105.41 60.6552 0)
+			(at 110.1852 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
